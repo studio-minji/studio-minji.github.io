@@ -99,11 +99,12 @@ footer p{color:#d9bfae;margin:0 0 6px;max-width:760px}
     <li><strong>Our own authorization.</strong> The OAuth access and refresh tokens for our own Google account, which let the Application act on our channel.</li>
     <li><strong>Our own channel data.</strong> Our channel name, and the titles, descriptions, thumbnails, playlists, privacy status, and upload details (such as the original file name) of our own videos.</li>
     <li><strong>Public video information.</strong> Public details of Creative Commons-licensed videos, such as the title, channel name, and license, used to confirm the license and credit the original creator.</li>
+    <li><strong>Comments on our videos.</strong> The text of comments that viewers post on our own videos and the public display name shown with each comment, used only to decide whether and how to reply.</li>
   </ul>
-  <p>We never ask viewers or other channel owners to sign in to the Application, and we do not access Google user data that belongs to anyone else.</p>
+  <p>We never ask viewers or other channel owners to sign in to the Application. Apart from public comments posted on our own videos, we do not access Google user data that belongs to anyone else.</p>
 
   <h2>3. How we use it</h2>
-  <p>We use this information only to publish and manage videos on our own channel and to credit the creators of Creative Commons footage we use. We do not use it for advertising, profiling, or sale, and we do not combine it with other data about any person.</p>
+  <p>We use this information only to publish and manage videos on our own channel, to reply to comments on our own videos, and to credit the creators of Creative Commons footage we use. We do not use it for advertising, profiling, or sale, and we do not combine it with other data about any person.</p>
 
   <h2>4. Storage and security</h2>
   <p>Tokens and working records are kept only on computers we control. We do not publish them or send them to anyone else.</p>
@@ -112,12 +113,13 @@ footer p{color:#d9bfae;margin:0 0 6px;max-width:760px}
   <ul>
     <li>We keep our tokens only while we need them to run our channel, and we delete them when we stop using the Application.</li>
     <li>We refresh or delete stored YouTube API data at least every 30 days, as the YouTube API Services Developer Policies require.</li>
+    <li>We delete the text and display names of viewer comments from our records within 30 days.</li>
     <li>You can remove the Application's access to a Google account at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">security.google.com/settings/security/permissions</a>.</li>
     <li>If you believe we hold information about you and would like it deleted, email us and we will delete it within 30 days.</li>
   </ul>
 
   <h2>6. Sharing</h2>
-  <p>We do not sell, rent, or share YouTube or Google user data. Information is sent only to Google and YouTube when the Application calls their APIs. We may disclose information if the law requires it.</p>
+  <p>We do not sell or rent YouTube or Google user data, and we do not share it except as described here. Information is sent to Google and YouTube when the Application calls their APIs. To draft a reply, the comment text and the commenter's public display name are also sent to our AI service provider, Anthropic, through its API, and are used only to write that reply. We may disclose information if the law requires it.</p>
 
   <h2>7. YouTube API Services</h2>
   <p>The Application uses YouTube API Services. YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Terms of Service</a> apply, and information handled by Google is subject to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
