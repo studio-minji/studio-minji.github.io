@@ -182,10 +182,11 @@ footer p{color:#d9bfae;margin:0 0 6px;max-width:760px}
     <p>On our own channel, the application:</p>
     <ol class="steps">
       <li>uploads videos we have edited <code>videos.insert</code></li>
+      <li>sets the thumbnail image of our own long videos <code>thumbnails.set</code></li>
       <li>changes the privacy status of our own videos when needed <code>videos.update</code></li>
       <li>creates our playlists and adds our videos to them <code>playlists.insert</code> <code>playlistItems.insert</code></li>
       <li>posts our own comment on our videos <code>commentThreads.insert</code></li>
-      <li>reads our own channel name <code>channels.list</code></li>
+      <li>reads information about our own channel, videos, and playlists, such as our channel name, our recent uploads, and which videos are already in a playlist <code>channels.list</code> <code>videos.list</code> <code>playlistItems.list</code></li>
     </ol>
     <div class="note">
       <p>Separately, using an API key and no user sign-in, the application looks up public information about Creative Commons-licensed videos (<code>videos.list</code>, <code>channels.list</code>, <code>playlistItems.list</code>) to confirm each license and record the original creator for credit.</p>
